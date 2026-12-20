@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My AR Asset</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body { margin: 0; font-family: sans-serif; }
+    model-viewer { width: 100vw; height: 100vh; background: #eee; }
+  </style>
+</head>
+<body>
+  <model-viewer
+    src="apple.glb"
+    alt="3D model of my scanned apple"
+    ar
+    ar-modes="scene-viewer webxr"
+    ar-scale="fixed"
+    camera-controls
+    auto-rotate
+    shadow-intensity="1">
+  </model-viewer>
+</body>
+</html>
